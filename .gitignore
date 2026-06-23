@@ -1,0 +1,33 @@
+###== Python ===
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+###== IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+###== Config with secrets ===
+config.json
+config.yaml
+.env
+
+###== Reports (generated output) ===
+reports/
+
+###== OS ===
+.DS_Store
+Thumbs.db
+
+###== Scripts (development utilities) ===
+scripts/
+
+###== Git ===
+*.orig
+_fix_*
